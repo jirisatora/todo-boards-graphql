@@ -1,0 +1,7 @@
+{
+    "accessDenied": "Přístup odepřen.",
+    "notFound": "Nenalezeno.",
+    "validationFailed": "Nevalidní data.",
+    "generalError": "Bohužel došlo k neznáme chybě.",
+    "bodyRequired": "Nebylo předáno tělo požadavku."
+}

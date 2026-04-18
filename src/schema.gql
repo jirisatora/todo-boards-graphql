@@ -1,0 +1,138 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type LoginResultDto {
+  accessToken: String!
+  refreshToken: String!
+}
+
+type RegisterResultDto {
+  userId: String!
+}
+
+type RefreshTokenResultDto {
+  accessToken: String!
+  refreshToken: String!
+}
+
+type CreateBoardResultDto {
+  boardId: String!
+}
+
+type BoardItemDto {
+  id: String!
+  name: String!
+}
+
+type GetBoardsResultDto {
+  boards: [BoardItemDto!]!
+  page: Int!
+  pageCount: Int!
+}
+
+type TodoTagItemDto {
+  id: String!
+  name: String!
+}
+
+type TodoItemDto {
+  id: String!
+  name: String!
+  description: String!
+  done: Boolean!
+  tags: [TodoTagItemDto!]!
+}
+
+type GetTodosResultDto {
+  todos: [TodoItemDto!]!
+  page: Int!
+  pageCount: Int!
+}
+
+type CreateTodoResultDto {
+  todoId: String!
+}
+
+type UserDto {
+  id: String!
+  userName: String!
+  emailVerified: Boolean!
+}
+
+type Query {
+  getMe: UserDto!
+  getBoards(query: PaginationQueryDto): GetBoardsResultDto!
+  getTodos(boardId: String!, query: PaginationQueryDto): GetTodosResultDto!
+}
+
+input PaginationQueryDto {
+  page: Int = 1
+  limit: Int = 20
+  search: String
+}
+
+type Mutation {
+  register(data: RegisterDto!): RegisterResultDto!
+  login(data: LoginDto!): LoginResultDto!
+  refreshToken(data: RefreshTokenDto!): RefreshTokenResultDto!
+  logout(data: RefreshTokenDto!): Boolean!
+  resendVerificationEmail: Boolean!
+  verifyEmail(userId: String, token: String): Boolean!
+  deleteUnverifiedAccount(userId: String, token: String): Boolean!
+  forgottenPassword(data: ForgottenPasswordDto!): Boolean!
+  resetPassword(data: ResetPasswordDto!): Boolean!
+  createBoard(data: CreateBoardDto!): CreateBoardResultDto!
+  renameBoard(boardId: String!, data: RenameBoardDto!): Boolean!
+  deleteBoard(boardId: String!): Boolean!
+  createTodo(boardId: String!, data: CreateTodoDto!): CreateTodoResultDto!
+  updateTodo(boardId: String!, todoId: String!, data: UpdateTodoDto!): Boolean!
+  deleteTodo(boardId: String!, todoId: String!): Boolean!
+}
+
+input RegisterDto {
+  userName: String!
+  email: String!
+  password: String!
+}
+
+input LoginDto {
+  email: String!
+  password: String!
+}
+
+input RefreshTokenDto {
+  refreshToken: String!
+}
+
+input ForgottenPasswordDto {
+  email: String!
+}
+
+input ResetPasswordDto {
+  token: String!
+  userId: String!
+  email: String!
+  newPassword: String!
+}
+
+input CreateBoardDto {
+  name: String!
+}
+
+input RenameBoardDto {
+  name: String!
+}
+
+input CreateTodoDto {
+  name: String!
+  description: String
+  tags: [String!]
+}
+
+input UpdateTodoDto {
+  name: String
+  description: String
+  done: Boolean
+  tags: [String!]
+}

@@ -1,0 +1,21 @@
+{
+    "error": {
+        "boardNameEmpty": "Název tabule nesmí být prázdný.",
+        "boardNameTooLong": "Název tabule nesmí být delší než {maxLength} znaků.",
+        "boardNotFound": "Tabule nenalezena.",
+        "todoNameEmpty": "Název úkolu nesmí být prázdný.",
+        "todoNameTooLong": "Název úkolu nesmí být delší než {maxLength} znaků.",
+        "todoNotFound": "Úkol nenalezen.",
+        "todoUpdateEmpty": "Pro aktualizaci úkolu je potřeba poslat alespoň jedno pole.",
+        "todoDoneInvalid": "Pole done musí být true nebo false.",
+        "todoDescriptionInvalid": "Popis úkolu musí být text.",
+        "tagsInvalid": "Pole tags musí být pole textových hodnot.",
+        "tagNameTooLong": "Název tagu nesmí být delší než {maxLength} znaků.",
+        "pageMustBeNumber": "Parametr page musí být číslo.",
+        "limitMustBeNumber": "Parametr limit musí být číslo.",
+        "pageMustBeAtLeastOne": "Parametr page musí být alespoň 1.",
+        "limitMustBeAtLeastOne": "Parametr limit musí být alespoň 1.",
+        "limitTooLarge": "Parametr limit nesmí být větší než {maxLimit}.",
+        "searchMustBeString": "Parametr search musí být text."
+    }
+}

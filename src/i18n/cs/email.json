@@ -1,0 +1,13 @@
+{
+    "senderName": "TODO Boards",
+    "emailVerification": {
+        "subject": "Ověření emailu",
+        "body": "Ověř svůj účet kliknutím <a href=\"{verificationUrl}\">zde</a>. Pokud nechceš ověřit svůj účet, můžeš ho odstranit kliknutím <a href=\"{deleteUnverifiedAccountUrl}\">zde</a>.",
+        "plainTextBody": "Ověř svůj účet navštívením: {verificationUrl}. Pokud nechceš ověřit svůj účet, můžeš ho odstranit navštívením: {deleteUnverifiedAccountUrl}."
+    },
+    "passwordReset": {
+        "subject": "Zapomenuté heslo",
+        "body": "Zažádal jsi o vytvoření nového hesla. Můžeš si jej vytvořit kliknutím <a href=\"{resetUrl}\">zde</a>. Pokud jsi o nové heslo nežádal, můžeš tento e-mail ignorovat.",
+        "plainTextBody": "Zažádal jsi o vytvoření nového hesla. Můžeš si jej vytvořit navštívením {resetUrl}. Pokud jsi o nové heslo nežádal, můžeš tento e-mail ignorovat."
+    }
+}
